@@ -5,7 +5,7 @@ export default function Resume() {
   return (
     <div className="resume-container">
       <div className="resume-note">
-        Note - this resume was last updated on November 5th, 2026. Please
+        Note - this resume was last updated on December 16th, 2026. Please
         contact Chris for a more updated version.
       </div>
       <object data={resumePdf} type="application/pdf" className="resume">
